@@ -47,7 +47,7 @@ class AssetManager {
             else if (filename.endsWith('.jpg') || filename.endsWith('.jpeg')) contentType = 'image/jpeg';
             else if (filename.endsWith('.mp3')) contentType = 'audio/mpeg';
             else if (filename.endsWith('.json')) contentType = 'application/json';
-            
+            else if (filename.endsWith('.wasm')) contentType = 'application/wasm';
             // Create response with actual file content
             const response = new Response(networkResponse.body, {
                 headers: { 'Content-Type': contentType}
@@ -138,6 +138,7 @@ class AssetManager {
         { url: './js/utils/howler.min.js', filename: 'howler.min.js' },
         { url: './js/utils/pdf.min.js', filename: 'pdf.min.js' },
         { url: './js/utils/mammoth.browser.min.js', filename: 'mammoth.browser.min.js' },
+        { url: './js/utils/sql-wasm.wasm', filename: 'sql-wasm.wasm' },
         
         // ========== IMAGE AND AUDIO ASSETS ==========
         

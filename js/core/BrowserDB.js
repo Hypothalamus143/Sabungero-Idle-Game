@@ -6,7 +6,7 @@ class BrowserDB {
         try {
             // Initialize SQL.js
             const SQL = await initSqlJs({
-                locateFile: file => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/${file}`
+                locateFile: file => `./js/utils/${file}`
             });
             
             this.db = new SQL.Database();
