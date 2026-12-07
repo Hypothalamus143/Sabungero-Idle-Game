@@ -197,7 +197,8 @@ class AssetManager {
         { url: './assets/maps/running_accessories_spritesheet.json', filename: 'running_accessories_map.json' },
         { url: './assets/maps/idle_spritesheet.json', filename: 'idle_map.json' },
         { url: './assets/maps/talking_accessory.json', filename: 'talking_accessory.json' },
-        { url: './assets/maps/talking_spritesheet.json', filename: 'talking_spritesheet.json' }
+        { url: './assets/maps/talking_spritesheet.json', filename: 'talking_spritesheet.json' },
+        { url: './assets/maps/smokescreen_spritesheet.json', filename: 'smokescreen_spritesheet.json' }
     ];
 }
     async clearAllAssets() {
