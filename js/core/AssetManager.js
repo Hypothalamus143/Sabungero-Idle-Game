@@ -138,6 +138,7 @@ class AssetManager {
         { url: './js/utils/howler.min.js', filename: 'howler.min.js' },
         { url: './js/utils/pdf.min.js', filename: 'pdf.min.js' },
         { url: './js/utils/mammoth.browser.min.js', filename: 'mammoth.browser.min.js' },
+        { url: './js/utils/sql-wasm.js', filename: 'sql-wasm.js' },
         { url: './js/utils/sql-wasm.wasm', filename: 'sql-wasm.wasm' },
         
         // ========== IMAGE AND AUDIO ASSETS ==========
